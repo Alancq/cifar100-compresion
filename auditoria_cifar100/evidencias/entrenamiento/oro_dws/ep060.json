@@ -1,0 +1,37 @@
+{
+  "candidate": "oro_dws",
+  "epoch": 60,
+  "fullValFp32": 0.4128,
+  "modelo": "ep060.onnx",
+  "parametros": 33636,
+  "macs": 1145856,
+  "pico_activaciones_bytes": 14336,
+  "pico_en": "Conv /features/features.2/f/f.0/f.0.0/Conv",
+  "pesos_bytes": 54272,
+  "calibrationImages": 512,
+  "calibrationSeconds": 0.6330982069998754,
+  "opsOnnx": [
+    "Conv",
+    "Flatten",
+    "Gemm",
+    "GlobalAveragePool",
+    "Relu"
+  ],
+  "platformsPpq": {
+    "ESPDL_S3_INT8": 31
+  },
+  "container": "EDL2",
+  "nodesEspdl": 18,
+  "opsEspdl": [
+    "Conv",
+    "Flatten",
+    "Gemm",
+    "GlobalAveragePool",
+    "Transpose"
+  ],
+  "finiteLogits": true,
+  "valInt8": 0.41532976827094475,
+  "valFloat": 0.4159982174688057,
+  "validationImages": 4488,
+  "levelsOnValidation": []
+}

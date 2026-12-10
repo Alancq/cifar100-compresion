@@ -1,0 +1,16 @@
+{
+  "shared": {
+    "epochs": 120,
+    "milestones": [30, 60, 90, 120],
+    "seed": 0,
+    "batchSize": 128,
+    "valBatchSize": 500,
+    "lr": 0.1,
+    "weightDecay": 0.0005
+  },
+  "candidates": {
+    "bronce_residual": {"alpha": 0.9, "temperature": 4.0},
+    "oro_dws": {"alpha": null, "temperature": null},
+    "plata_ir": {"alpha": 0.5, "temperature": 4.0}
+  }
+}

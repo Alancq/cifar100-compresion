@@ -1,0 +1,29 @@
+{
+  "pesos_bytes": 115456,
+  "calibrationImages": 512,
+  "calibrationSeconds": 0.845981466000012,
+  "opsOnnx": [
+    "Add",
+    "Conv",
+    "Flatten",
+    "Gemm",
+    "GlobalAveragePool",
+    "Relu"
+  ],
+  "platformsPpq": {
+    "ESPDL_S3_INT8": 40
+  },
+  "container": "EDL2",
+  "nodesEspdl": 30,
+  "opsEspdl": [
+    "Add",
+    "Conv",
+    "Flatten",
+    "Gemm",
+    "GlobalAveragePool",
+    "Relu",
+    "RequantizeLinear",
+    "Transpose"
+  ],
+  "finiteLogits": true
+}

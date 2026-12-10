@@ -1,0 +1,48 @@
+Comando con PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1 CUDA_VISIBLE_DEVICES="" OMP_NUM_THREADS=4
+auditoria_cifar100/.venv/bin/python -u evaluaciones/tp_cifar100/evaluar.py auditoria_cifar100/modelos_finales/oro.onnx --device cpu --n-test 10000 --verbose --espdl auditoria_cifar100/artefactos/evaluacion_oficial/oro.espdl --json auditoria_cifar100/evidencias/evaluacion_oficial/oro.json
+
+=== oro.onnx ===
+Parámetros:            33,636  (~32.8 KB en int8)
+MACs:                  1.15 M
+Pico de activaciones:  14.0 KB  (en Conv /features/features.2/f/f.0/f.0.0/Conv)
+Cuantizando a int8 con esp-ppq y midiendo accuracy en 10000 imágenes de test...
+W1210 12:25:49.527000 52401 torch/utils/cpp_extension.py:183] No CUDA runtime is found, using CUDA_HOME='/usr'
+
+    ___________ ____        ____  ____  ____
+   / ____/ ___// __ \      / __ \/ __ \/ __ \
+  / __/  \__ \/ /_/ /_____/ /_/ / /_/ / / / /
+ / /___ ___/ / ____/_____/ ____/ ____/ /_/ /
+/_____//____/_/         /_/   /_/    \___\_\
+
+
+[12:25:49] ConvTranspose Decomposition Pass Running ... Finished.
+[12:25:49] PPQ Quantization Fusion Pass Running ...       Finished.
+[12:25:49] PPQ Quantize Simplify Pass Running ...         Finished.
+[12:25:49] PPQ Parameter Quantization Pass Running ...    Finished.
+[12:25:49] PPQ Runtime Calibration Pass Running ...
+Calibration Progress(Phase 1):   0%|          | 0/16 [00:00<?, ?it/s]
+Calibration Progress(Phase 1): 100%|██████████| 16/16 [00:00<00:00, 235.91it/s]
+
+Calibration Progress(Phase 2):   0%|          | 0/16 [00:00<?, ?it/s]
+Calibration Progress(Phase 2): 100%|██████████| 16/16 [00:00<00:00, 175.63it/s]
+Finished.
+[12:25:50] PPQ Quantization Alignment Pass Running ...    Finished.
+[12:25:50] PPQ Passive Parameter Quantization Running ... Finished.
+--------- Network Snapshot ---------
+Num of Op:                    [31]
+Num of Quantized Op:          [31]
+Num of Variable:              [62]
+Num of Quantized Var:         [62]
+------- Quantization Snapshot ------
+Num of Quant Config:          [92]
+ACTIVATED:                    [32]
+OVERLAPPED:                   [45]
+PASSIVE:                      [15]
+Network Quantization Finished.
+Pesos (.espdl):        53.0 KB  (auditoria_cifar100/artefactos/evaluacion_oficial/oro.espdl)
+Accuracy float:        56.18 %
+Accuracy int8 (sim):   54.18 %
+Niveles que cumple:    Oro
+Compite:               no (hay que cumplir la fila de Bronce)
+Score:                 0.0325  (menor es mejor)
+Tiempo real: 6.139 s

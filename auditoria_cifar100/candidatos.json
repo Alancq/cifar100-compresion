@@ -1,0 +1,46 @@
+{
+  "bronce_residual": {
+    "stem": [24, 2],
+    "stages": [["basic", 24, 2, 1, 1], ["basic", 40, 2, 2, 1], ["basic", 56, 1, 2, 1]]
+  },
+  "bronce_hibrida": {
+    "stem": [16, 1],
+    "stages": [["dws", 24, 1, 2, 1], ["basic", 28, 2, 1, 1], ["basic", 40, 2, 2, 1], ["ir", 72, 2, 2, 2]],
+    "head": 96
+  },
+  "plata_ir": {
+    "stem": [24, 2],
+    "stages": [["basic", 24, 1, 1, 1], ["ir", 40, 2, 2, 2], ["ir", 64, 3, 2, 2]],
+    "head": 96
+  },
+  "oro_dws": {
+    "stem": [20, 2],
+    "stages": [["dws", 28, 2, 1, 1], ["dws", 48, 2, 2, 1], ["dws", 72, 2, 2, 1]],
+    "head": 96
+  },
+  "oro_ir": {
+    "stem": [16, 2],
+    "stages": [["dws", 24, 1, 1, 1], ["dws", 32, 1, 2, 1], ["ir", 32, 2, 1, 2], ["ir", 48, 2, 2, 2]],
+    "head": 72
+  },
+  "oro_residual": {
+    "stem": [16, 2],
+    "stages": [["dws", 24, 1, 1, 1], ["basic", 28, 1, 2, 1], ["basic", 32, 1, 2, 1], ["basic", 32, 1, 1, 1]],
+    "head": 64
+  },
+  "bronce_hibrida_ligera": {
+    "stem": [16, 1],
+    "stages": [["dws", 24, 1, 2, 1], ["basic", 28, 2, 1, 1], ["basic", 36, 2, 2, 1], ["ir", 64, 2, 2, 2]],
+    "head": 80
+  },
+  "oro_ir_ligera": {
+    "stem": [16, 2],
+    "stages": [["dws", 24, 1, 1, 1], ["dws", 32, 1, 2, 1], ["ir", 32, 2, 1, 2], ["ir", 40, 2, 2, 2]],
+    "head": 64
+  },
+  "oro_residual_ligera": {
+    "stem": [16, 2],
+    "stages": [["dws", 24, 1, 1, 1], ["basic", 24, 1, 2, 1], ["basic", 32, 1, 2, 1], ["ir", 32, 1, 1, 1]],
+    "head": 56
+  }
+}

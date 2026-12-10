@@ -1,0 +1,7 @@
+{
+  "modelo": "baseline_resnet56.onnx",
+  "parametros": 859492,
+  "macs": 125753600,
+  "pico_activaciones_bytes": 49152,
+  "pico_en": "Conv /features/features.1/c2/c2.0/Conv"
+}

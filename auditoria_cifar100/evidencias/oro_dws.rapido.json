@@ -1,0 +1,7 @@
+{
+  "modelo": "oro_dws.onnx",
+  "parametros": 33244,
+  "macs": 1145856,
+  "pico_activaciones_bytes": 14336,
+  "pico_en": "Conv /features/features.2/f/f.0/f.0.0/Conv"
+}

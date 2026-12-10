@@ -1,0 +1,86 @@
+{
+  "exactMatch": [
+    "config",
+    "epoch",
+    "state_dict",
+    "optimizer",
+    "scheduler",
+    "scaler",
+    "rng",
+    "best"
+  ],
+  "shortRunEpochs": 2,
+  "int8Smoke": {
+    "candidate": "bronce_residual",
+    "epoch": 2,
+    "fullValFp32": 0.2538,
+    "modelo": "ep002.onnx",
+    "parametros": 130996,
+    "macs": 9669088,
+    "pico_activaciones_bytes": 18432,
+    "pico_en": "Conv /features/features.1/c2/c2.0/Conv",
+    "pesos_bytes": 157920,
+    "calibrationImages": 512,
+    "calibrationSeconds": 0.894587429999774,
+    "opsOnnx": [
+      "Add",
+      "Conv",
+      "Flatten",
+      "Gemm",
+      "GlobalAveragePool",
+      "Relu"
+    ],
+    "platformsPpq": {
+      "ESPDL_S3_INT8": 32
+    },
+    "container": "EDL2",
+    "nodesEspdl": 29,
+    "opsEspdl": [
+      "Add",
+      "Conv",
+      "Flatten",
+      "Gemm",
+      "GlobalAveragePool",
+      "Relu",
+      "RequantizeLinear",
+      "Transpose"
+    ],
+    "finiteLogits": true,
+    "valInt8": 0.2531194295900178,
+    "valFloat": 0.25467914438502676,
+    "validationImages": 4488,
+    "levelsOnValidation": []
+  },
+  "coverage": [
+    {
+      "epoch": 1,
+      "trainSamples": 45000,
+      "trainBatches": 352,
+      "lastTrainBatch": 72,
+      "valSamples": 5000,
+      "valBatches": 10,
+      "valFp32": 0.1384,
+      "trainSeconds": 3.859511769999699,
+      "valSeconds": 0.10267884499990032
+    },
+    {
+      "epoch": 2,
+      "trainSamples": 45000,
+      "trainBatches": 352,
+      "lastTrainBatch": 72,
+      "valSamples": 5000,
+      "valBatches": 10,
+      "valFp32": 0.2538,
+      "trainSeconds": 4.275096779999785,
+      "valSeconds": 0.1057426869997471
+    }
+  ],
+  "auditBatching": {
+    "trainSamples": 45000,
+    "trainBatches": 352,
+    "lastTrainBatch": 72,
+    "valSamples": 5000,
+    "valBatches": 5,
+    "valBatchSize": 1000
+  }
+}

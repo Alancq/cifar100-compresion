@@ -1,0 +1,57 @@
+Comando con PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1 CUDA_VISIBLE_DEVICES="" OMP_NUM_THREADS=4
+auditoria_cifar100/.venv/bin/python -u evaluaciones/tp_cifar100/evaluar.py auditoria_cifar100/modelos_finales/plata.onnx --device cpu --n-test 10000 --verbose --espdl auditoria_cifar100/artefactos/evaluacion_oficial/plata.espdl --json auditoria_cifar100/evidencias/evaluacion_oficial/plata.json
+
+=== plata.onnx ===
+Parámetros:            82,964  (~81.0 KB en int8)
+MACs:                  4.69 M
+Pico de activaciones:  18.0 KB  (en Conv /features/features.1/c2/c2.0/Conv)
+[datos] descargando CIFAR-100 test ...
+Cuantizando a int8 con esp-ppq y midiendo accuracy en 10000 imágenes de test...
+W1210 12:25:41.302000 52201 torch/utils/cpp_extension.py:183] No CUDA runtime is found, using CUDA_HOME='/usr'
+
+    ___________ ____        ____  ____  ____
+   / ____/ ___// __ \      / __ \/ __ \/ __ \
+  / __/  \__ \/ /_/ /_____/ /_/ / /_/ / / / /
+ / /___ ___/ / ____/_____/ ____/ ____/ /_/ /
+/_____//____/_/         /_/   /_/    \___\_\
+
+
+[12:25:41] ConvTranspose Decomposition Pass Running ... Finished.
+[12:25:41] PPQ Quantization Fusion Pass Running ...       Finished.
+[12:25:41] PPQ Quantize Simplify Pass Running ...         Finished.
+[12:25:41] PPQ Parameter Quantization Pass Running ...    Finished.
+[12:25:41] PPQ Runtime Calibration Pass Running ...
+Calibration Progress(Phase 1):   0%|          | 0/16 [00:00<?, ?it/s]
+Calibration Progress(Phase 1):  94%|█████████▍| 15/16 [00:00<00:00, 148.14it/s]
+Calibration Progress(Phase 1): 100%|██████████| 16/16 [00:00<00:00, 147.99it/s]
+
+Calibration Progress(Phase 2):   0%|          | 0/16 [00:00<?, ?it/s]
+Calibration Progress(Phase 2):  69%|██████▉   | 11/16 [00:00<00:00, 104.46it/s]
+Calibration Progress(Phase 2): 100%|██████████| 16/16 [00:00<00:00, 104.85it/s]
+Finished.
+[12:25:42] PPQ Quantization Alignment Pass Running ...    Finished.
+[12:25:42] PPQ Passive Parameter Quantization Running ... Finished.
+--------- Network Snapshot ---------
+Num of Op:                    [40]
+Num of Quantized Op:          [40]
+Num of Variable:              [81]
+Num of Quantized Var:         [81]
+------- Quantization Snapshot ------
+Num of Quant Config:          [124]
+ACTIVATED:                    [42]
+OVERLAPPED:                   [50]
+PASSIVE:                      [32]
+Network Quantization Finished.
+
+[INFO][ESPDL][2026-12-10 12:25:42]:  skip not QuantableOperation
+
+[INFO][ESPDL][2026-12-10 12:25:42]:  skip not QuantableOperation
+
+[INFO][ESPDL][2026-12-10 12:25:42]:  skip not QuantableOperation
+Pesos (.espdl):        113.4 KB  (auditoria_cifar100/artefactos/evaluacion_oficial/plata.espdl)
+Accuracy float:        63.24 %
+Accuracy int8 (sim):   62.74 %
+Niveles que cumple:    Plata
+Compite:               no (hay que cumplir la fila de Bronce)
+Score:                 0.0784  (menor es mejor)
+Tiempo real: 15.471 s

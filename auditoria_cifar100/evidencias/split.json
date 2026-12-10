@@ -1,0 +1,18 @@
+{
+  "splitSeed": 2026,
+  "train": {
+    "count": 45000,
+    "classes": 100,
+    "indexSha256": "0f1c04f40eadeb7f9e7e32531cd7019955f5e0646df31e025f1c23bde607f3a9"
+  },
+  "val": {
+    "count": 5000,
+    "classes": 100,
+    "indexSha256": "e890b23deaaa149c23b4bb3b5a7aa558745dc0bb447cd81cc8273083269837e3"
+  },
+  "arrays": [
+    "x_train",
+    "y_train"
+  ],
+  "overlap": 0
+}

@@ -1,0 +1,81 @@
+{
+  "selectionMetric": "valInt8",
+  "calibrationImages": 512,
+  "validationImages": 4488,
+  "testEvaluated": false,
+  "models": [
+    {
+      "role": "principal",
+      "candidate": "plata_ir",
+      "epoch": 120,
+      "valFp32": 0.6519607843137255,
+      "valInt8": 0.6463903743315508,
+      "espdlBytes": 116096,
+      "macs": 4688512,
+      "ramBytes": 18432,
+      "levelsOnValidation": [
+        "Bronce",
+        "Plata"
+      ],
+      "epochsTrained": 120,
+      "trainSeconds": 502.9712320819999,
+      "medianEpochSeconds": 4.134853888999942,
+      "onnx": {
+        "path": "auditoria_cifar100/artefactos/entrenamiento/plata_ir/ep120.onnx",
+        "sha256": "2a4cd30553d1be736cd4fc65d54dd9753f874f50a1c79063245a73e50ae427d7"
+      },
+      "espdl": {
+        "path": "auditoria_cifar100/artefactos/entrenamiento/plata_ir/ep120.espdl",
+        "sha256": "3dbb966dc05798b1e26d65eaf242adcdc671ebb7ce625c84bd746ffa6130aaed"
+      }
+    },
+    {
+      "role": "principal",
+      "candidate": "oro_dws",
+      "epoch": 116,
+      "valFp32": 0.5739750445632799,
+      "valInt8": 0.553698752228164,
+      "espdlBytes": 54272,
+      "macs": 1145856,
+      "ramBytes": 14336,
+      "levelsOnValidation": [
+        "Oro"
+      ],
+      "epochsTrained": 120,
+      "trainSeconds": 236.6628884690026,
+      "medianEpochSeconds": 1.8852671915001338,
+      "onnx": {
+        "path": "auditoria_cifar100/artefactos/entrenamiento/oro_dws/ep116.onnx",
+        "sha256": "081bcf219f818914cc25e11fad17e4dd653f73bbf5b4a5ea016008495939b0e7"
+      },
+      "espdl": {
+        "path": "auditoria_cifar100/artefactos/entrenamiento/oro_dws/ep116.espdl",
+        "sha256": "f5ea880fee047a3956e0f99c1fcc7955420dfd324cdebb42f9df2e2960477e6f"
+      }
+    },
+    {
+      "role": "respaldo",
+      "candidate": "bronce_residual",
+      "epoch": 114,
+      "valFp32": 0.6350267379679144,
+      "valInt8": 0.6341354723707665,
+      "espdlBytes": 156576,
+      "macs": 9669088,
+      "ramBytes": 18432,
+      "levelsOnValidation": [
+        "Bronce"
+      ],
+      "epochsTrained": 120,
+      "trainSeconds": 436.5832874859989,
+      "medianEpochSeconds": 3.605607485999826,
+      "onnx": {
+        "path": "auditoria_cifar100/artefactos/entrenamiento/bronce_residual/ep114.onnx",
+        "sha256": "320cc3df2e424d22e26ea41e19f3da81a7c97f65acf34e8cab154265b4e2758a"
+      },
+      "espdl": {
+        "path": "auditoria_cifar100/artefactos/entrenamiento/bronce_residual/ep114.espdl",
+        "sha256": "5108e7c16ed1e2015dd36ca99d4bf87a9f8498984580d8748612d66cd0149341"
+      }
+    }
+  ]
+}

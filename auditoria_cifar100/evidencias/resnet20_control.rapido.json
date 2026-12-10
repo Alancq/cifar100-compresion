@@ -1,0 +1,7 @@
+{
+  "modelo": "resnet20_control.onnx",
+  "parametros": 276868,
+  "macs": 40818944,
+  "pico_activaciones_bytes": 49152,
+  "pico_en": "Conv /features/features.1/c2/c2.0/Conv"
+}

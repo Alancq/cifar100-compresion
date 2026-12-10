@@ -1,0 +1,22 @@
+{
+  "python": "3.11.16",
+  "pytorch": "2.15.0+cu132",
+  "cudaRuntime": "13.2",
+  "cuDNN": 92600,
+  "gpu": "NVIDIA GeForce RTX 3070",
+  "computeCapability": [
+    8,
+    6
+  ],
+  "vramBytes": 8217755648,
+  "convolutionDtype": "torch.float16",
+  "finiteGradient": true,
+  "packages": {
+    "torchvision": "0.29.2",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.32.0",
+    "onnxsim": "0.4.36",
+    "esp-ppq": "1.2.10",
+    "numpy": "2.4.6"
+  }
+}

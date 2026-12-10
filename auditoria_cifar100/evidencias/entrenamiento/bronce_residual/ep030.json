@@ -1,0 +1,41 @@
+{
+  "candidate": "bronce_residual",
+  "epoch": 30,
+  "fullValFp32": 0.4704,
+  "modelo": "ep030.onnx",
+  "parametros": 130996,
+  "macs": 9669088,
+  "pico_activaciones_bytes": 18432,
+  "pico_en": "Conv /features/features.1/c2/c2.0/Conv",
+  "pesos_bytes": 157248,
+  "calibrationImages": 512,
+  "calibrationSeconds": 0.9118995469998481,
+  "opsOnnx": [
+    "Add",
+    "Conv",
+    "Flatten",
+    "Gemm",
+    "GlobalAveragePool",
+    "Relu"
+  ],
+  "platformsPpq": {
+    "ESPDL_S3_INT8": 32
+  },
+  "container": "EDL2",
+  "nodesEspdl": 28,
+  "opsEspdl": [
+    "Add",
+    "Conv",
+    "Flatten",
+    "Gemm",
+    "GlobalAveragePool",
+    "Relu",
+    "RequantizeLinear",
+    "Transpose"
+  ],
+  "finiteLogits": true,
+  "valInt8": 0.4681372549019608,
+  "valFloat": 0.4712566844919786,
+  "validationImages": 4488,
+  "levelsOnValidation": []
+}

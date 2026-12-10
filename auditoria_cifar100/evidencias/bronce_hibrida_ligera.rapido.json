@@ -1,0 +1,7 @@
+{
+  "modelo": "bronce_hibrida_ligera.onnx",
+  "parametros": 112972,
+  "macs": 11221952,
+  "pico_activaciones_bytes": 21504,
+  "pico_en": "Conv /features/features.2/c2/c2.0/Conv"
+}

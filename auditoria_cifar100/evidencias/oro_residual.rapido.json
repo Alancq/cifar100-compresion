@@ -1,0 +1,7 @@
+{
+  "modelo": "oro_residual.onnx",
+  "parametros": 60056,
+  "macs": 1752320,
+  "pico_activaciones_bytes": 10240,
+  "pico_en": "Conv /features/features.1/f/f.1/f.1.0/Conv"
+}

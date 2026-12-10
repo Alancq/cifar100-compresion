@@ -1,0 +1,12 @@
+evaluaciones/tp_cifar100/evaluar.py: OK
+evaluaciones/tp_cifar100/reglas.json: OK
+evaluaciones/tp_cifar100/baseline_resnet56.onnx: OK
+evaluaciones/tp_cifar100/baseline_resnet56.pth: OK
+evaluaciones/tp_cifar100/datos.py: OK
+evaluaciones/tp_cifar100/entrenar.py: OK
+evaluaciones/tp_cifar100/modelos.py: OK
+evaluaciones/tp_cifar100/pyproject.toml: OK
+evaluaciones/tp_cifar100/uv.lock: OK
+auditoria_cifar100/modelos_finales/plata.onnx: OK
+auditoria_cifar100/modelos_finales/oro.onnx: OK
+3d33b7f2136d85898c71d2390b9e3b3d0a4e4bc91748cc04494d3624d409d0bd  auditoria_cifar100/evidencias/entrenamiento/seleccion.json

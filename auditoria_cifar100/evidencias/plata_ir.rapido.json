@@ -1,0 +1,7 @@
+{
+  "modelo": "plata_ir.onnx",
+  "parametros": 82076,
+  "macs": 4688512,
+  "pico_activaciones_bytes": 18432,
+  "pico_en": "Conv /features/features.1/c2/c2.0/Conv"
+}

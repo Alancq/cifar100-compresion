@@ -1,0 +1,7 @@
+{
+  "modelo": "oro_residual_ligera.onnx",
+  "parametros": 37732,
+  "macs": 1271776,
+  "pico_activaciones_bytes": 10240,
+  "pico_en": "Conv /features/features.1/f/f.1/f.1.0/Conv"
+}
